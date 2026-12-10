@@ -53,9 +53,8 @@ export default function Contact() {
             className="leading-relaxed mb-10 text-[1.025rem]"
             style={{ color: "var(--text-2)" }}
           >
-            I&apos;m open to new opportunities, collaborations, and conversations
-            about data and AI. Whether you have a question or just want to say hi,
-            my inbox is always open.
+            I&apos;m always up for a conversation about data and AI. Whether you
+            have a question or just want to say hi, my inbox is always open.
           </p>
         </Reveal>
 

@@ -2,8 +2,6 @@ import SectionHeader from "./SectionHeader";
 import Reveal from "./Reveal";
 
 const stats = [
-  { value: "3.92", label: "GPA" },
-  { value: "5×", label: "Dean's List" },
   { value: "3+", label: "Industry roles" },
   { value: "B.S.", label: "Stats & Data Science" },
 ];

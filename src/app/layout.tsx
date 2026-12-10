@@ -14,7 +14,7 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   title: "Kalynn Willis — Data Engineer & Data Scientist",
   description:
-    "Data Engineer and Data Scientist building AI products and IoT data pipelines. UW-Madison Statistics & Data Science.",
+    "Data Engineer at AprilAire building AI products and the data pipelines behind connected air-quality devices.",
 };
 
 export default function RootLayout({
