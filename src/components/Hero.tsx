@@ -15,21 +15,6 @@ function HeroActions({ className = "" }: { className?: string }) {
       >
         View Projects
       </a>
-      <a
-        href="/resume.pdf"
-        className="px-5 py-2.5 rounded-md text-sm font-medium transition-colors"
-        style={{ border: "1px solid var(--border-strong)", color: "var(--text-2)" }}
-        onMouseEnter={(e) => {
-          e.currentTarget.style.borderColor = "var(--accent)";
-          e.currentTarget.style.color = "var(--accent)";
-        }}
-        onMouseLeave={(e) => {
-          e.currentTarget.style.borderColor = "var(--border-strong)";
-          e.currentTarget.style.color = "var(--text-2)";
-        }}
-      >
-        Resume ↗
-      </a>
       <SocialLinks className="ml-1" />
     </div>
   );
@@ -90,7 +75,7 @@ export default function Hero() {
               air-quality devices — with a background in biology and genetics research.
             </p>
 
-            {/* CTA buttons + social — desktop: under bio (mobile shows below photo) */}
+            {/* CTA button + social — desktop only */}
             <HeroActions className="hidden md:flex gap-3" />
           </div>
 

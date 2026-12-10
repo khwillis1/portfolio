@@ -44,12 +44,22 @@ type Experience = {
 
 const experiences: Experience[] = [
   {
+    title: "Data Engineer",
+    company: "AprilAire",
+    icon: <IoTIcon />,
+    period: "Sep 2026 – Present",
+    bullets: [
+      "Joined full-time after my co-op, continuing work on Merv, MCP servers, and the AWS data pipelines behind AprilAire's connected air-quality devices.",
+    ],
+    tags: ["Python", "AWS", "MCP", "IoT"],
+  },
+  {
     title: "Data Engineer Co-op",
     company: "AprilAire",
     icon: <IoTIcon />,
-    period: "Jan 2026 – Present",
+    period: "Jan 2026 – Aug 2026",
     bullets: [
-      "Proposed and built Merv, an AI healthy-air assistant that recommends personalized HVAC and air-quality products through conversational interactions — currently in development, to be rolled out across AprilAire's web and mobile platforms.",
+      "Proposed and built Merv, an AI healthy-air assistant that recommends personalized HVAC and air-quality products through conversational interactions, built for rollout across AprilAire's web and mobile platforms.",
       "Built MCP servers that connect LLM agents to thermostats, indoor air systems, and cloud APIs, enabling conversational device control and predictive automation based on weather forecasts and live sensor data.",
       "Developed AWS ETL pipelines and monitoring infrastructure for ingesting IoT telemetry, surfacing pipeline failures quickly, and supporting downstream analytics and ML workflows.",
     ],

@@ -97,24 +97,6 @@ export default function Navbar() {
               </a>
             );
           })}
-          <a
-            href="/resume.pdf"
-            className="text-sm px-3 py-1.5 rounded transition-colors"
-            style={{
-              border: "1px solid var(--border-strong)",
-              color: "var(--text-2)",
-            }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.borderColor = "var(--accent)";
-              e.currentTarget.style.color = "var(--accent)";
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.borderColor = "var(--border-strong)";
-              e.currentTarget.style.color = "var(--text-2)";
-            }}
-          >
-            Resume
-          </a>
         </div>
 
         {/* Mobile toggle — animated bar morph */}
@@ -173,13 +155,6 @@ export default function Navbar() {
               </a>
             );
           })}
-          <a
-            href="/resume.pdf"
-            className="text-sm"
-            style={{ color: "var(--accent)" }}
-          >
-            Resume ↗
-          </a>
         </div>
       )}
     </nav>
