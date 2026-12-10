@@ -25,32 +25,25 @@ const links = [
 ];
 
 /**
- * Compact icon links to GitHub + LinkedIn.
- * `withLabels` shows the text label next to each icon (used in Contact).
+ * Compact icon links to GitHub + LinkedIn. Each 18px icon is padded to a
+ * 44px hit area; the negative vertical margin keeps the row height unchanged.
  */
-export default function SocialLinks({
-  withLabels = false,
-  className = "",
-}: {
-  withLabels?: boolean;
-  className?: string;
-}) {
+export default function SocialLinks({ className = "" }: { className?: string }) {
   return (
-    <div className={`flex items-center gap-${withLabels ? "6" : "4"} ${className}`}>
+    <div className={`flex items-center ${className}`}>
       {links.map((l) => (
         <a
           key={l.label}
           href={l.href}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center gap-2 text-sm transition-colors"
+          className="p-[13px] -my-[13px] transition-colors"
           style={{ color: "var(--text-3)" }}
           aria-label={l.label}
           onMouseEnter={(e) => (e.currentTarget.style.color = "var(--accent)")}
           onMouseLeave={(e) => (e.currentTarget.style.color = "var(--text-3)")}
         >
           {l.icon}
-          {withLabels && <span>{l.label}</span>}
         </a>
       ))}
     </div>

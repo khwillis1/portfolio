@@ -57,7 +57,7 @@ export default function ProjectDrawer({
             {/* Close */}
             <button
               onClick={onClose}
-              className="absolute right-5 top-5 transition-colors"
+              className="absolute right-2 top-2 p-[11px] transition-colors"
               style={{ color: "var(--text-3)" }}
               aria-label="Close"
               onMouseEnter={(e) => (e.currentTarget.style.color = "var(--accent)")}

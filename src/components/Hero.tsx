@@ -15,7 +15,8 @@ function HeroActions({ className = "" }: { className?: string }) {
       >
         View Projects
       </a>
-      <SocialLinks className="ml-1" />
+      {/* -9px offsets the icons' 13px hit-area padding so the visible gap stays 16px */}
+      <SocialLinks className="-ml-[9px]" />
     </div>
   );
 }
@@ -24,7 +25,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="min-h-screen flex items-start px-6 pt-10 pb-16 md:pt-28 md:pb-20 relative overflow-hidden"
+      className="min-h-screen flex items-start px-6 pt-[64px] pb-16 md:pt-28 md:pb-20 relative overflow-hidden"
     >
       {/* Barely-there warm radial background detail */}
       <div
@@ -114,9 +115,11 @@ export default function Hero() {
                   />
                 </div>
               </div>
-              <p className="text-center text-[10px] font-mono tracking-widest uppercase mt-3" style={{ color: "var(--text-3)" }}>
+              <p className="text-center text-[11px] font-mono tracking-widest uppercase mt-3" style={{ color: "var(--text-3)" }}>
                 UW–Madison, 2026
               </p>
+              {/* Social links — mobile only (desktop shows them beside the CTA) */}
+              <SocialLinks className="mt-3 md:hidden" />
             </div>
           </div>
 
@@ -126,7 +129,7 @@ export default function Hero() {
 
       {/* Scroll indicator (desktop only — collides with content on short mobile screens) */}
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 hidden md:flex flex-col items-center gap-2" style={{ color: "var(--text-3)" }}>
-        <span className="font-mono text-[10px] tracking-widest uppercase">scroll</span>
+        <span className="font-mono text-[11px] tracking-widest uppercase">scroll</span>
         <svg
           className="animate-scroll-bounce"
           width="16"

@@ -101,7 +101,7 @@ export default function Navbar() {
 
         {/* Mobile toggle — animated bar morph */}
         <button
-          className="md:hidden flex flex-col justify-center items-center w-8 h-8 gap-[5px]"
+          className="md:hidden flex flex-col justify-center items-center w-[44px] h-[44px] -mr-[6px] gap-[5px]"
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label="Toggle menu"
           aria-expanded={menuOpen}
@@ -134,7 +134,7 @@ export default function Navbar() {
       {/* Mobile menu */}
       {menuOpen && (
         <div
-          className="md:hidden px-6 py-5 flex flex-col gap-5"
+          className="md:hidden px-6 py-2 flex flex-col"
           style={{
             background: "var(--surface)",
             borderTop: "1px solid var(--border)",
@@ -147,7 +147,7 @@ export default function Navbar() {
                 key={l.href}
                 href={l.href}
                 aria-current={isActive ? "true" : undefined}
-                className="text-sm transition-colors"
+                className="text-sm min-h-[44px] flex items-center transition-colors"
                 style={{ color: isActive ? "var(--accent)" : "var(--text-2)" }}
                 onClick={() => setMenuOpen(false)}
               >

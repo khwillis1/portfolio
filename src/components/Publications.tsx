@@ -69,7 +69,7 @@ export default function Publications() {
               >
                 <div className="flex flex-wrap items-center gap-x-2 gap-y-1 mb-3">
                   <span
-                    className="font-mono text-[10px] tracking-widest uppercase px-2.5 py-1 rounded"
+                    className="font-mono text-[11px] tracking-widest uppercase px-2.5 py-1 rounded"
                     style={{
                       background: "var(--bg-tinted)",
                       border: "1px solid var(--border)",
@@ -127,7 +127,7 @@ export default function Publications() {
                       href={link.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-mono text-xs px-3 py-1.5 rounded transition-colors"
+                      className="inline-flex items-center min-h-[44px] md:min-h-0 font-mono text-xs px-3 py-1.5 rounded transition-colors"
                       style={{
                         background: "var(--bg-tinted)",
                         border: "1px solid var(--border)",
