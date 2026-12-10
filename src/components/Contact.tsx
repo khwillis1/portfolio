@@ -76,7 +76,7 @@ export default function Contact() {
             </span>
             <button
               onClick={copyEmail}
-              className="transition-colors"
+              className="p-[14px] -m-[14px] transition-colors"
               style={{ color: "var(--text-3)" }}
               aria-label="Copy email"
               onMouseEnter={(e) => (e.currentTarget.style.color = "var(--accent)")}
@@ -95,10 +95,10 @@ export default function Contact() {
           </div>
 
           {/* CTA — hover darkens to var(--accent-deep), NOT green */}
-          <div className="block mb-10">
+          <div className="block mb-7">
             <a
               href={`mailto:${EMAIL}`}
-              className="inline-block px-7 py-3 rounded-md text-sm font-medium text-white transition-colors"
+              className="inline-flex items-center min-h-[44px] px-7 py-3 rounded-md text-sm font-medium text-white transition-colors"
               style={{ background: "var(--accent)" }}
               onMouseEnter={(e) => (e.currentTarget.style.background = "var(--accent-deep)")}
               onMouseLeave={(e) => (e.currentTarget.style.background = "var(--accent)")}
@@ -115,7 +115,7 @@ export default function Contact() {
                 href={s.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 text-sm transition-colors"
+                className="flex items-center gap-2 text-sm min-h-[44px] transition-colors"
                 style={{ color: "var(--text-3)" }}
                 aria-label={s.label}
                 onMouseEnter={(e) => (e.currentTarget.style.color = "var(--accent)")}
